@@ -1,0 +1,7 @@
+[component]
+name = "battery"
+category = "system"
+engine = "power_management"
+language = "Rust"
+stability = "stable"
+description = "SigmaOS battery and power management tool"
