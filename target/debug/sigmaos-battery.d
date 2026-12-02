@@ -1,1 +1,0 @@
-/home/aaryansinghchauhan/sigmaos-work/SigmaOS-battery/target/debug/sigmaos-battery: /home/aaryansinghchauhan/sigmaos-work/SigmaOS-battery/src/lib.rs /home/aaryansinghchauhan/sigmaos-work/SigmaOS-battery/src/main.rs
