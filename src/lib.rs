@@ -17,10 +17,15 @@ pub struct BatteryInfo {
 
 impl BatteryInfo {
     pub fn from_sysfs() -> Self {
-        let capacity = Self::read_sysfs_int("/sys/class/power_supply/BAT0/capacity").unwrap_or(0) as u8;
-        let status = Self::read_sysfs_str("/sys/class/power_supply/BAT0/status").unwrap_or("Unknown".into());
-        let energy = Self::read_sysfs_float("/sys/class/power_supply/BAT0/energy_now").unwrap_or(0.0) / 1_000_000.0;
-        let power = Self::read_sysfs_float("/sys/class/power_supply/BAT0/power_now").unwrap_or(0.0) / 1_000_000.0;
+        let capacity =
+            Self::read_sysfs_int("/sys/class/power_supply/BAT0/capacity").unwrap_or(0) as u8;
+        let status =
+            Self::read_sysfs_str("/sys/class/power_supply/BAT0/status").unwrap_or("Unknown".into());
+        let energy = Self::read_sysfs_float("/sys/class/power_supply/BAT0/energy_now")
+            .unwrap_or(0.0)
+            / 1_000_000.0;
+        let power = Self::read_sysfs_float("/sys/class/power_supply/BAT0/power_now").unwrap_or(0.0)
+            / 1_000_000.0;
 
         Self {
             capacity_percent: capacity,
@@ -43,8 +48,10 @@ impl BatteryInfo {
     }
 
     pub fn status_line(&self) -> String {
-        format!("battery: {}% | {} | {:.2} Wh | {:.2} W",
-                self.capacity_percent, self.status, self.energy_wh, self.power_w)
+        format!(
+            "battery: {}% | {} | {:.2} Wh | {:.2} W",
+            self.capacity_percent, self.status, self.energy_wh, self.power_w
+        )
     }
 }
 
