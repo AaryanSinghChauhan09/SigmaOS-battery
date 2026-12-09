@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-battery
 - **Description:** SigmaOS battery and power management tool
-- **Implementation:** Rust crate — 2 source file(s), ~97 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~425 LOC
 - **Language:** Rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
+- **Last commit:** battery: real power_supply scanner (2026-12-09)
 - **Working tree:** clean
 
 ## Connection status
