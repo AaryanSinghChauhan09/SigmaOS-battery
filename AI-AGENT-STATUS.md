@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~97 LOC
 - **Language:** Rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: per-family Debian convention rules in agent status (2026-12-09)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
+- **Working tree:** clean
 
 ## Connection status
 
