@@ -5,13 +5,16 @@ use sigmaos_battery::BatteryInfo;
 use std::env;
 use std::process::exit;
 
+const USAGE: &str = "sigmaos-battery — SigmaOS battery and power management tool";
+
 fn usage() -> ! {
-    eprintln!("sigmaos-battery — SigmaOS battery and power management tool");
-    eprintln!();
-    eprintln!("Usage:");
-    eprintln!("  sigmaos-battery          Show battery status");
-    eprintln!("  sigmaos-battery --json   Show battery status in JSON format");
-    exit(2);
+    eprintln!("{USAGE}");
+    std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn main() {
@@ -25,6 +28,6 @@ fn main() {
         Some("-h") | Some("--help") | None => {
             println!("{}", info.status_line());
         }
-        _ => usage(),
+        _ => help(),
     }
 }
