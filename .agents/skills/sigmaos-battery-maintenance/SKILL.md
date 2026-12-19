@@ -1,6 +1,6 @@
 ---
 name: sigmaos-battery-maintenance
-description: Maintain SigmaOS-battery (system): SigmaOS battery and power management tool
+description: "Maintain SigmaOS-battery (system): SigmaOS battery and power management tool"
 ---
 
 # SigmaOS-battery Maintenance & Parity Skill
