@@ -4,7 +4,7 @@ SigmaOS battery and power management tool
 
 ## Overview
 
-`SigmaOS-battery` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-battery` — SigmaOS battery and power management tool. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
