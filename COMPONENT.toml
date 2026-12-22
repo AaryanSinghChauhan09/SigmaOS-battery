@@ -6,5 +6,9 @@ language = "Rust"
 stability = "stable"
 description = "SigmaOS battery and power management tool"
 
+[contract]
+provides = ["sigmaos-battery"]
+depends_on = []
+
 [maturity]
 status = "implemented"

@@ -6,7 +6,7 @@ SigmaOS battery and power management tool
 
 SigmaOS-battery is a SigmaOS component. **Language:** Rust · **Stability:** stable · **Category:** system
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-battery`
 
 **Depends on:** (none)
 
