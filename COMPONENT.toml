@@ -2,7 +2,7 @@
 name = "battery"
 category = "system"
 engine = "power_management"
-language = "Rust"
+language = "rust"
 stability = "stable"
 description = "SigmaOS battery and power management tool"
 
