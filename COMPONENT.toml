@@ -1,6 +1,6 @@
 [component]
 name = "SigmaOS-battery"
-category = "system"
+category = "Applications"
 engine = "power_management"
 language = "rust"
 stability = "stable"
