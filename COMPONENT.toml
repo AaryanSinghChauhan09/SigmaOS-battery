@@ -1,5 +1,5 @@
 [component]
-name = "battery"
+name = "SigmaOS-battery"
 category = "system"
 engine = "power_management"
 language = "rust"
