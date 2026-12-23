@@ -11,4 +11,4 @@ provides = ["sigmaos-battery"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
