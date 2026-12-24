@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-battery
-- **Description:** SigmaOS battery and power management tool
+- **Description:** Battery and power management tool
 - **Implementation:** Rust — 2 source file(s), ~426 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1

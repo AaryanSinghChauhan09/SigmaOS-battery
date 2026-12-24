@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-battery` code, tests, manifests, or d
 |-------|-------|
 | **Name** | `SigmaOS-battery` |
 | **Kebab** | `battery` |
-| **Description** | SigmaOS battery and power management tool |
+| **Description** | Battery and power management tool |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | system |

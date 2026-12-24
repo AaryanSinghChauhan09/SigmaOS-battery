@@ -1,6 +1,6 @@
 # SigmaOS-battery Component Wiki
 
-SigmaOS battery and power management tool
+Battery and power management tool
 
 ## Overview
 

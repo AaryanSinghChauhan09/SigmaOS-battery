@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS battery and power management tool
+- **Description:** Battery and power management tool
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `battery` · Version `0.1.0` · Kind `app_integration` · Category `system`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

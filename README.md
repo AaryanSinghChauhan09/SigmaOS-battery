@@ -1,6 +1,6 @@
 # SigmaOS-battery
 
-SigmaOS battery and power management tool.
+Battery and power management tool.
 
 ## Overview
 Provides battery status, power information, and energy management for portable systems.

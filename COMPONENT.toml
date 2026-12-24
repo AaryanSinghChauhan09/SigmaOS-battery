@@ -4,7 +4,7 @@ category = "Applications"
 engine = "power_management"
 language = "rust"
 stability = "stable"
-description = "SigmaOS battery and power management tool"
+description = "Battery and power management tool"
 license = "GPL-3.0-or-later"
 
 [contract]
